@@ -1,0 +1,32 @@
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\ASM 1.exe
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\ASM 1.deps.json
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\ASM 1.runtimeconfig.json
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\ASM 1.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\ASM 1.pdb
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM_1.Form1.resources
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.AssemblyInfo.cs
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\refint\ASM 1.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.pdb
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.genruntimeconfig.cache
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ref\ASM 1.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM_1.Customers.resources
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM_1.Emlooyees.resources
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM_1.ProductImports.resources
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM_1.Products.resources
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM_1.SalesDetails.resources
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM_1.SalesInvoices.resources
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM_1.cboEmployee.resources
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM_1.MainMenu.resources
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\ASM 1\ASM 1\obj\Debug\net8.0-windows\ASM 1.csproj.Up2Date
